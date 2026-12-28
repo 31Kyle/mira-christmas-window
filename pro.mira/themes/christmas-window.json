@@ -1,0 +1,77 @@
+{
+  "label": "Christmas Window",
+  "family": "dark",
+  "surfaceOpacity": 0.8,
+  "colors": {
+    "bg": "#061521",
+    "chrome": "#071c20",
+    "fg": "#fff0d0",
+    "accent": "#ecc37b"
+  },
+  "tokens": {
+    "--th-sidebar": "rgba(7, 37, 29, 0.78)",
+    "--th-nav-bg": "#051d17",
+    "--th-window": "transparent",
+    "--th-header": "rgba(10, 29, 41, 0.56)",
+    "--th-bubble": "rgba(16, 54, 42, 0.78)",
+    "--th-bubble-own": "rgba(116, 26, 48, 0.80)",
+    "--th-control-bg": "rgba(28, 66, 92, 0.62)",
+    "--th-control-bg-h": "rgba(40, 86, 114, 0.74)",
+    "--th-primary": "#a8223d",
+    "--th-primary-fg": "#fff2d6",
+    "--th-primary-h": "#bc2c49",
+    "--accent-text": "#f0cc8e",
+    "--accent-fg": "#141a1c",
+    "--th-focus": "#dcf3fd",
+    "--th-action": "#bfe7f5",
+    "--th-action-fg": "#071f29",
+    "--th-fg-4": "#c8d8d0",
+    "--th-fg-5": "#adc4c2",
+    "--th-fg-faint": "#b8d0d8",
+    "--edge-subtle": "rgba(156, 210, 236, 0.28)",
+    "--edge-default": "rgba(184, 228, 248, 0.44)",
+    "--edge-strong": "#dcf3fd",
+    "--brand-glow-a": "#eff9ff",
+    "--brand-glow-b": "#ffda92",
+    "--term-bg": "#05111b",
+    "--term-fg": "#e8e9dc"
+  },
+  "style": {
+    "corners": "round",
+    "depth": "flat",
+    "bubble": "round"
+  },
+  "images": [
+    {
+      "area": "window",
+      "source": "assets/winter-window.png",
+      "size": "cover",
+      "position": [
+        50,
+        50
+      ],
+      "opacity": 1
+    },
+    {
+      "area": "conversation",
+      "source": "assets/winter-snow.webp",
+      "still": "assets/winter-still.png",
+      "size": "cover",
+      "position": [
+        50,
+        50
+      ],
+      "opacity": 0.96,
+      "mobile": {
+        "source": "assets/winter-still.png"
+      }
+    }
+  ],
+  "motion": {
+    "pointer": "light",
+    "run": "beam",
+    "select": "liquid",
+    "message": "rise",
+    "switch": "reveal"
+  }
+}

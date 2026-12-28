@@ -1,0 +1,24 @@
+{
+  "name": "christmas-window",
+  "version": "0.3.5",
+  "description": "Christmas winter palette with higher frosted-style translucency (surfaceOpacity 0.8), flat crisp frosty hairline borders, bright snowy-white pointer edge light, calm top bokeh lights, and pure steady 30fps soft snowfall.",
+  "keywords": [
+    "mira-theme",
+    "christmas",
+    "winter",
+    "snow",
+    "translucent"
+  ],
+  "extensions": {
+    "pro.mira": {
+      "apiVersion": 1,
+      "displayName": "Christmas Window",
+      "category": "themes",
+      "contributes": {
+        "themes": [
+          "pro.mira/themes/christmas-window.json"
+        ]
+      }
+    }
+  }
+}
