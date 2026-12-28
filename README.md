@@ -15,14 +15,14 @@
 ### 方法一：在 Mira 中从 GitHub 直接安装
 
 1. 打开 Mira 左侧 **插件（Plugins）** › **Mira 插件** › **添加**。
-2. 填入仓库地址：`atbwck/mira-christmas-window`（或 `https://github.com/atbwck/mira-christmas-window`）。
+2. 填入仓库地址：`31Kyle/mira-christmas-window`（或 `https://github.com/31Kyle/mira-christmas-window`）。
 3. 确认安装完成后，前往 **设置 › 外观与语言**，在深色主题中选择 **Christmas Window**。
 
 ### 方法二：从本地文件夹安装
 
 1. 克隆仓库或下载 ZIP 并解压：
    ```bash
-   git clone https://github.com/atbwck/mira-christmas-window.git
+   git clone https://github.com/31Kyle/mira-christmas-window.git
    ```
 2. 打开 Mira 左侧 **插件（Plugins）** › **Mira 插件** › **添加你自己的（Add your own）** › **从本地文件夹添加（Add from local folder）**，选中解压后的 `mira-christmas-window` 目录。
 3. 前往 **设置 › 外观与语言**，在深色主题中选择 **Christmas Window**。
